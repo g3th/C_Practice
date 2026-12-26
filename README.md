@@ -6,3 +6,6 @@ Practicing C to hopefully move onto Open_GL in C++. Currently buildling my game 
 
 
 View at your own peril.
+
+
+Oh yeah, forgot....AIII.... 🖕
